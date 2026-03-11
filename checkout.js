@@ -17,7 +17,7 @@ function processData() {
     let money = PARAMS.get("money");
     document.getElementById("money").innerText = `You have ${money} pesos`;
 
-    let change = (total-money);
+    let change = (money-total);
     if (money>=total){
         output=total;
     }
@@ -26,5 +26,6 @@ function processData() {
     }
 
     document.getElementById("change").innerText = `Your change is ${change} pesos`;
+
 
 }
