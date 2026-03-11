@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>checkout calculator</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Vince Leonard A. Sagayno">
+    </head>
+    <body>
+       <form name="checkout" action="checkout.html" onsubmit="return validateForm();">
+            <label for="costumer">Input your name: </label>
+            <input type="text" name="user" id="user" required>
+
+            <br><br>
+
+            <h3>How many pieces do you need?</h3>
+            <h3>Pencil: 10 pesos</h3>
+            <h3>Ballpen: 15 pesos</h3>
+
+            <label for="pencil">Pencil:</label>
+            <input type="number" name="pencil" id="pencil" required min="0">
+
+            <br><br>
+
+            <label for="ballpen">Ballpen: </label>
+            <input type="number" name="ballpen" id="ballpen" required min="0">
+
+            <label for="money">Money in Php:</label>
+            <input type="number" name="money" id="money" required min="0" step="1">
+             
+            <br><br>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+       
+
+        <script src="index.js"></script>
+    </body>
+</html>
